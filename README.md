@@ -1,4 +1,8 @@
-# Pulse-tube cryocooler | Cycle energy budgets
+# Pulse-tube cryocooler thermodynamics
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#cryo) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 Across cycles 20–29, the piston input varied by just 0.12% of its mean while cold-wall heat extraction rose 15.5%. Acoustic repeatability hid a thermal transient.
 
