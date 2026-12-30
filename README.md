@@ -6,7 +6,7 @@
 
 Across cycles 20–29, the piston input varied by just 0.12% of its mean while cold-wall heat extraction rose 15.5%. Acoustic repeatability hid a thermal transient.
 
-[Technical study, portfolio pages 18–20](study.pdf) · [Ten cycle energy budgets](cycle_budget.csv)
+[Portfolio pages 32–36](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=32) · [Standalone study](study.pdf) · [Ten cycle energy budgets](cycle_budget.csv)
 
 ![Pulse-tube cryocooler | Cycle energy budgets](assets/technical/cycles.png)
 
